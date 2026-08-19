@@ -1,0 +1,26 @@
+# Python tomonidan yaratiladigan kesh fayllar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual muhit papkalari (masalan, venv, .venv)
+venv/
+env/
+ENV/
+.venv/
+
+# Django sozlamalari va maxfiy ma'lumotlar
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# IDE va muharrirlar uchun sozlamalar
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
